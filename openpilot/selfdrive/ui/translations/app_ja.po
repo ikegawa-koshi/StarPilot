@@ -41035,3 +41035,1386 @@ msgstr "• 安全基準に適合していない可能性があります。"
 #: openpilot/starpilot/galaxy/web/js/offline-road-maps.js
 msgid "≈ {} tiles · {} to download · {} on the comma"
 msgstr "≈ {}タイル · ダウンロード {} · comma 内 {}"
+
+#: openpilot/starpilot/galaxy/web/js/flm.js
+msgid "1\">{} drives in your steering history ·"
+msgstr "1\">ステアリング履歴のドライブ {}件 ·"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "A download is already running"
+msgstr "すでにダウンロードを実行中です"
+
+#: openpilot/starpilot/galaxy/web/js/models.js
+msgid "About {} left"
+msgstr "残り約 {}"
+
+#: openpilot/starpilot/ui/feature_settings_compact.py
+msgid "Actuator delay — automatic"
+msgstr "アクチュエーター遅延（自動）"
+
+#: openpilot/starpilot/galaxy/web/js/starport.js
+msgid "Adapter is in pairing mode"
+msgstr "アダプターがペアリングモードになっている"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Add profile"
+msgstr "プロファイルを追加"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Again"
+msgstr "もう一度"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Allow data uploading"
+msgstr "データのアップロードを許可"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Alpha longitudinal"
+msgstr "Alpha Longitudinal"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "And create a project."
+msgstr "。プロジェクトを作成します。"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "And turn on"
+msgstr "、次をオンにします:"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Apn settings"
+msgstr "APN 設定"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Archive checksum mismatch"
+msgstr "アーカイブのチェックサムが一致しません"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Archive length mismatch"
+msgstr "アーカイブのサイズが一致しません"
+
+#: openpilot/starpilot/soloist/supervisor.py
+msgid "Audio output closed"
+msgstr "音声出力が閉じられました"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Automatic Updates"
+msgstr "自動アップデート"
+
+#: openpilot/starpilot/ui/lane_change_feature.py
+msgid "Automatic turn initiation"
+msgstr "右左折の自動開始"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Best"
+msgstr "ベスト"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Best score could not be saved"
+msgstr "ベストスコアを保存できませんでした"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Best score unavailable"
+msgstr "ベストスコアを取得できません"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Bizarro"
+msgstr "ビザロ"
+
+#: openpilot/starpilot/system/starport/apk_identity.py
+msgid "Bundle ({})"
+msgstr "バンドル（{}）"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Cabin camera data"
+msgstr "車内カメラのデータ"
+
+#: openpilot/selfdrive/ui/mici/onroad/augmented_road_view.py
+msgid "Camera switching"
+msgstr "カメラを切り替え中"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Cancelling..."
+msgstr "キャンセル中..."
+
+#: openpilot/starpilot/system/starport/usb_accessory.py
+msgid "Car disconnected"
+msgstr "車が切断されました"
+
+#: openpilot/starpilot/galaxy/web/js/starport.js
+msgid "Car’s pairing screen is open"
+msgstr "車のペアリング画面が開いている"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Cellular metered"
+msgstr "従量制のモバイル回線"
+
+#: openpilot/starpilot/galaxy/spotify_setup.py
+msgid "Change the phone"
+msgstr "スマートフォンを変更する"
+
+#: openpilot/starpilot/galaxy/spotify_setup.py
+msgid "Change where music plays"
+msgstr "音楽の再生先を変更する"
+
+#: openpilot/starpilot/galaxy/spotify_setup.py
+msgid "Change your Spotify account"
+msgstr "Spotify のアカウントを変更する"
+
+#: openpilot/starpilot/system/starport/session.py
+msgid "Channel open rejected"
+msgstr "チャンネルの開設が拒否されました"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Check for update"
+msgstr "アップデートを確認"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Checking version metadata..."
+msgstr "バージョン情報を確認中..."
+
+#: openpilot/system/ui/mici_setup.py
+msgid "Choose software"
+msgstr "ソフトウェアを選択"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid ""
+"Claim\n"
+"prime trial"
+msgstr ""
+"prime を\n"
+"無料で試す"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Claim prime trial"
+msgstr "prime を無料で試す"
+
+#: openpilot/starpilot/galaxy/spotify_setup.py
+msgid "Clear the cache"
+msgstr "キャッシュをクリアする"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Connect lets you review recent driving footage and bookmark events."
+msgstr "connect では、最近の走行映像を確認したり、イベントをブックマークしたりできます。"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"Connect to\n"
+"internet"
+msgstr ""
+"インターネットに\n"
+"接続"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Copying..."
+msgstr "コピー中..."
+
+#: openpilot/starpilot/galaxy/web/js/map-operations.js
+msgid "Covers an approximate rectangle ({}), {} groups. This can transfer up to {} and use up to {} of new disk space. Existing regions are kept; overlapping areas are refreshed. The combined map is selected for the next map service start."
+msgstr "は、おおよその矩形範囲（{}）、{}グループです。最大 {} を転送し、新たに最大 {} のディスク容量を使用します。既存の地域は残り、重なるエリアは更新されます。統合した地図は次回の地図サービス起動時に使用されます。"
+
+#: openpilot/starpilot/galaxy/setting_descriptions.py
+msgid "Crawling speeds"
+msgstr "微速域"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Creating folder..."
+msgstr "フォルダを作成中..."
+
+#: openpilot/starpilot/ui/lane_change_feature.py
+msgid "Cruise requirement for automatic lane changes"
+msgstr "自動車線変更のクルーズ作動条件"
+
+#: openpilot/system/ui/mici_setup.py
+msgid "Custom software URL..."
+msgstr "カスタムソフトウェアの URL..."
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "DATE"
+msgstr "日付"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Data"
+msgstr "データ"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"Decline &\n"
+"uninstall"
+msgstr ""
+"同意せずに\n"
+"アンインストール"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Delete permanently?"
+msgstr "完全に削除しますか？"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Delete stopped. Some items may already have been removed."
+msgstr "削除を中止しました。一部の項目はすでに削除されている可能性があります。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Deleting..."
+msgstr "削除中..."
+
+#: openpilot/starpilot/galaxy/web/js/uniden.js
+msgid "Detected. Saving enables the integration."
+msgstr "を検出しました。保存すると連携が有効になります。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Device ID"
+msgstr "デバイス ID"
+
+#: openpilot/starpilot/ui/preview_shell.py
+msgid "Device: offroad"
+msgstr "デバイス: 停車中"
+
+#: openpilot/starpilot/ui/preview_shell.py
+msgid "Device: onroad"
+msgstr "デバイス: 走行中"
+
+#: openpilot/starpilot/ui/preview_shell.py
+msgid "Device: unavailable"
+msgstr "デバイス: 利用不可"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Disable cellular"
+msgstr "モバイル回線を無効化"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Disengage on accelerator"
+msgstr "アクセルで解除"
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "Display unavailable ({})"
+msgstr "表示できません（{}）"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Do you want to share video data for training?"
+msgstr "学習用に映像データを共有しますか？"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Done."
+msgstr "完了しました。"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "Download and install while parked. Restarts automatically."
+msgstr "駐車中にダウンロードしてインストールします。自動的に再起動します。"
+
+#: openpilot/starpilot/audio/downloads.py
+#: openpilot/system/ui/mici_setup.py
+msgid "Download failed"
+msgstr "ダウンロード失敗"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Download update"
+msgstr "アップデートをダウンロード"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Downloads are unavailable"
+msgstr "ダウンロードを利用できません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"Driver\n"
+"camera preview"
+msgstr ""
+"ドライバーカメラの\n"
+"プレビュー"
+
+#: openpilot/selfdrive/ui/mici/onroad/augmented_road_view.py
+msgid "Driver camera unavailable"
+msgstr "ドライバーカメラを利用できません"
+
+#: openpilot/selfdrive/ui/mici/onroad/cabin_camera_dialog.py
+msgid "Driver detected"
+msgstr "ドライバーを検出"
+
+#: openpilot/starpilot/galaxy/web/js/route-cleanup.js
+msgid "Driving route"
+msgstr "走行ルート"
+
+#: openpilot/starpilot/vehicle_selection.py
+msgid "Duplicate key"
+msgstr "キーが重複しています"
+
+#: openpilot/starpilot/galaxy/web/js/log-help.js
+msgid "E.g. 8BitDo Micro, Xbox Wireless, PS5 DualSense"
+msgstr "例: 8BitDo Micro、Xbox Wireless、PS5 DualSense"
+
+#: openpilot/starpilot/galaxy/web/js/uniden.js
+msgid "E.g. Head unit"
+msgstr "例: ヘッドユニット"
+
+#: openpilot/starpilot/galaxy/web/js/models.js
+msgid "EGPU variant"
+msgstr "eGPU 版"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Enable roaming"
+msgstr "ローミングを有効にする"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Enable tethering"
+msgstr "テザリングを有効にする"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Enabling alpha longitudinal"
+msgstr "Alpha Longitudinal の有効化"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Enter APN..."
+msgstr "APN を入力..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Enter GitHub username..."
+msgstr "GitHub のユーザー名を入力..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Enter a nickname..."
+msgstr "ニックネームを入力..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "Enter password..."
+msgstr "パスワードを入力..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Esim error"
+msgstr "eSIM エラー"
+
+#: openpilot/starpilot/galaxy/flm_backup.py
+msgid "Existing manual settings"
+msgstr "既存の手動設定"
+
+#: openpilot/starpilot/soloist/package.py
+msgid "Exit code {}"
+msgstr "終了コード {}"
+
+#: openpilot/starpilot/galaxy/web/js/spotify.js
+msgid "Expires on {}"
+msgstr "有効期限: {}"
+
+#: openpilot/starpilot/galaxy/web/js/spotify.js
+msgid "Expiry date unavailable"
+msgstr "有効期限は不明"
+
+#: openpilot/system/ui/mici_reset.py
+msgid "Factory reset"
+msgstr "初期化"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Failed to update"
+msgstr "アップデート失敗"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Feather"
+msgstr "フェザー"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Feather ready"
+msgstr "フェザー準備完了"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Files is available only while parked."
+msgstr "「ファイル」は駐車中のみ利用できます。"
+
+#: openpilot/starpilot/galaxy/web/js/flm.js
+msgid "FindingAccepted(idea))\">Accepted findings stay eligible for Auto Learn. Review the other suggested values below."
+msgstr "findingAccepted(idea))\">承認した検出結果も Auto Learn の対象のままです。そのほかの提案値は下で確認してください。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Finish setup"
+msgstr "セットアップを完了"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "First occurrence"
+msgstr "1 回目"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Float"
+msgstr "浮上"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Folder"
+msgstr "フォルダ"
+
+#: openpilot/system/ui/tici_setup.py
+msgid "For Custom Software"
+msgstr "カスタムソフトウェア用"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "For place search."
+msgstr "（場所検索用）。"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "For routes and"
+msgstr "（ルート用）、"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "For the map,"
+msgstr "（地図用）、"
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "Frames stopped for {} s"
+msgstr "フレームが{}秒間止まっています"
+
+#: openpilot/starpilot/system/starport/hw_encoder.py
+msgid "Hardware encoder unavailable"
+msgstr "ハードウェアエンコーダーを利用できません"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Head unit closed the RFCOMM connection"
+msgstr "ヘッドユニットが RFCOMM 接続を閉じました"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Head unit did not answer in time"
+msgstr "ヘッドユニットが時間内に応答しませんでした"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Head unit rejected the connection (reason {})"
+msgstr "ヘッドユニットが接続を拒否しました（理由 {}）"
+
+#: openpilot/starpilot/galaxy/setting_descriptions.py
+msgid "Highway speeds"
+msgstr "高速道路の速度域"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Hold QR code to camera"
+msgstr "QR コードをカメラにかざす"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"How to restore to a\n"
+"factory state later"
+msgstr ""
+"あとで工場出荷時の\n"
+"状態に戻す方法"
+
+#: openpilot/starpilot/galaxy/web/js/onroad-layout-template.js
+msgid "In front"
+msgstr "を最前面に固定"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "In iPhone Settings."
+msgstr "（iPhone の設定で）。"
+
+#: openpilot/starpilot/system/starport/projection_onroad.py
+msgid "In {} Day{}"
+msgstr "残り {} Day{}"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Incorrect credentials"
+msgstr "認証情報が正しくありません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/initial_cruise_speed.py
+msgid "Initial max speed"
+msgstr "初期最高速度"
+
+#: openpilot/starpilot/galaxy/spotify_setup.py
+msgid "Install Spotify"
+msgstr "Spotify をインストールする"
+
+#: openpilot/system/ui/mici_setup.py
+msgid "Install openpilot"
+msgstr "openpilot をインストール"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Installing profile"
+msgstr "プロファイルをインストール中"
+
+#: openpilot/starpilot/audio/sound_pack.py
+msgid "Invalid WAV duration"
+msgstr "WAV の長さが無効です"
+
+#: openpilot/starpilot/audio/sound_pack.py
+msgid "Invalid WAV file"
+msgstr "WAV ファイルが無効です"
+
+#: openpilot/starpilot/audio/sound_pack.py
+msgid "Invalid WAV format"
+msgstr "WAV の形式が無効です"
+
+#: openpilot/starpilot/curve_speed/actions.py
+#: openpilot/starpilot/curve_speed/preferences.py
+msgid "Invalid saved document"
+msgstr "保存済みのデータが無効です"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Invalid sound archive"
+msgstr "サウンドアーカイブが無効です"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Invalid sound archive member"
+msgstr "サウンドアーカイブ内のファイルが無効です"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Invalid sound archive metadata"
+msgstr "サウンドアーカイブのメタデータが無効です"
+
+#: openpilot/starpilot/vehicle_selection.py
+msgid "Invalid vehicle selection"
+msgstr "車両の選択が無効です"
+
+#: openpilot/starpilot/galaxy/web/js/onroad-layout-template.js
+msgid "Is locked in front"
+msgstr "は最前面に固定されています"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "Is the one you need. It starts with"
+msgstr "です。先頭は次の文字です:"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid ""
+"Joystick debug\n"
+"mode"
+msgstr ""
+"ジョイスティック\n"
+"デバッグモード"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Lane departure warnings"
+msgstr "車線逸脱警告"
+
+#: openpilot/starpilot/galaxy_bluetooth/phone_ui.py
+msgid "Last used {} {}"
+msgstr "最終使用 {} {}"
+
+#: openpilot/starpilot/galaxy/web/js/models.js
+msgid "Less than a minute left"
+msgstr "残り1分未満"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Loading preview..."
+msgstr "プレビューを読み込み中..."
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Loading..."
+msgstr "読み込み中..."
+
+#: openpilot/starpilot/galaxy/web/js/record-history.js
+msgid "Local driving recordings"
+msgstr "ローカルの走行録画"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/terminal.py
+msgid "Local shell connection ended. Return to Desktop to try again."
+msgstr "ローカルシェルとの接続が終了しました。デスクトップに戻って、もう一度お試しください。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/terminal.py
+msgid "Local shell unavailable. Bash and tmux must be installed."
+msgstr "ローカルシェルを利用できません。Bash と tmux のインストールが必要です。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+#: openpilot/selfdrive/ui/mici/onroad/cabin_camera_dialog.py
+msgid "Looking for driver"
+msgstr "ドライバーを探しています"
+
+#: openpilot/starpilot/galaxy/setting_descriptions.py
+msgid "Low speeds"
+msgstr "低速域"
+
+#: openpilot/starpilot/galaxy/setting_descriptions.py
+msgid "Lower makes it respond sooner. Auto Learn can refine an accepted finding."
+msgstr "値を小さくすると早く反応します。Auto Learn では、承認済みの検出結果をさらに調整できます。"
+
+#: openpilot/starpilot/galaxy/web/js/flm.js
+msgid "M/s² · delay aligned"
+msgstr "m/s² · 遅延整合済み"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid ""
+"Make sure comma\n"
+"four can see your face"
+msgstr ""
+"comma four に顔が\n"
+"映るようにしてください"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Manage prime"
+msgstr "prime を管理"
+
+#: openpilot/starpilot/galaxy/setting_descriptions.py
+msgid "Medium speeds"
+msgstr "中速域"
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "Mirror source is not installed"
+msgstr "ミラーのソースがインストールされていません"
+
+#: openpilot/starpilot/ui/runtime_app.py
+msgid "Model action; turn the vehicle off and try again"
+msgstr "モデルの操作（車両の電源を切ってから、もう一度お試しください）"
+
+#: openpilot/starpilot/ui/runtime_app.py
+msgid "Model list changed; try again"
+msgstr "モデル一覧が変更されました。もう一度お試しください"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Moving..."
+msgstr "移動中..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Navigation (alpha)"
+msgstr "ナビゲーション（アルファ版）"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Network unavailable"
+msgstr "ネットワークを利用できません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Network usage"
+msgstr "従量制の設定"
+
+#: openpilot/starpilot/soloist/supervisor.py
+msgid "Network: the comma changed networks; Spotify is reconnecting"
+msgstr "network: comma のネットワークが切り替わったため、Spotify を再接続しています"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "New best!"
+msgstr "ベスト更新！"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "New folder"
+msgstr "新しいフォルダ"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "No compatible version"
+msgstr "互換性のあるバージョンがありません"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "No folders here."
+msgstr "フォルダがありません。"
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "No frames after {} s"
+msgstr "{}秒経ってもフレームがありません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "No sim"
+msgstr "SIM なし"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "No visible items."
+msgstr "表示できる項目がありません。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "No, don't upload"
+msgstr "アップロードしない"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Not an LPA code"
+msgstr "LPA コードではありません"
+
+#: openpilot/starpilot/galaxy_bluetooth/phone_ui.py
+msgid "Not used yet"
+msgstr "未使用"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Not yet started"
+msgstr "まだ開始していません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "Obtaining IP..."
+msgstr "IP アドレスを取得中..."
+
+#: openpilot/starpilot/galaxy/web/js/home.js
+msgid "Of distance"
+msgstr "距離比"
+
+#: openpilot/starpilot/navigation/mapbox_budget.py
+msgid "Offline map tiles"
+msgstr "オフライン地図タイル"
+
+#: openpilot/starpilot/galaxy/web/js/galaxy-setting-row.js
+msgid "On your comma"
+msgstr "comma で"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "Open a place in Google Maps or Apple Maps, tap Share, then choose StarPilot. The first time, scroll the app row to More and turn on StarPilot."
+msgstr "Google Maps または Apple Maps で場所を開き、「共有」をタップして StarPilot を選びます。初回は、アプリの列を「その他」までスクロールして StarPilot をオンにします。"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "Open a place in Google Maps, tap Share, then choose StarPilot."
+msgstr "Google Maps で場所を開き、「共有」をタップして StarPilot を選びます。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/terminal.py
+msgid "Opening local shell…"
+msgstr "ローカルシェルを開いています…"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot adaptive cruise control"
+msgstr "openpilot のアダプティブクルーズコントロール"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot can perform assisted lane changes."
+msgstr "openpilot は車線変更を支援できます。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot is a driver assistance system."
+msgstr "openpilot は運転支援システムです。"
+
+#: openpilot/selfdrive/ui/layouts/settings/device.py
+msgid "Openpilot is continuously calibrating, resetting is rarely required. Resetting calibration will restart openpilot if the car is powered on."
+msgstr "openpilot は常にキャリブレーションを行っているため、リセットが必要になることはほとんどありません。車の電源が入っている場合、キャリブレーションをリセットすると openpilot が再起動します。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot is not a self-driving car. You are fully responsible for driving the car."
+msgstr "openpilot は自動運転車ではありません。車の運転には、あなたが全責任を負います。"
+
+#: openpilot/selfdrive/ui/layouts/settings/firehose.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/firehose.py
+msgid ""
+"Openpilot learns to drive by watching humans, like you, drive.\n"
+"\n"
+"Firehose Mode allows you to maximize your training data uploads to improve openpilot's driving models. More data means bigger models, which means better End to End."
+msgstr ""
+"openpilot は、あなたのような人間の運転を見て運転を学習します。\n"
+"\n"
+"Firehose モードでは、学習データのアップロードを最大化して、openpilot の運転モデルの改善に協力できます。データが多いほどモデルを大きくでき、End to End の性能が向上します。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot uses the cabin camera to monitor driver attentiveness."
+msgstr "openpilot は車内カメラでドライバーの注意状態を監視します。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Openpilot uses your set speed as a maximum, not a target speed to drive."
+msgstr "openpilot は設定速度を、目標速度ではなく上限として使います。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Pair to connect"
+msgstr "ペアリングして接続"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Park the car before downloading"
+msgstr "ダウンロードする前に駐車してください"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Park the car before removing a sound pack"
+msgstr "サウンドパックを削除する前に駐車してください"
+
+#: openpilot/starpilot/system/starport/apk_identity.py
+msgid "Phone certificate"
+msgstr "スマートフォン用証明書"
+
+#: openpilot/starpilot/soloist/supervisor.py
+msgid "Phone: disconnected {} audio, car off"
+msgstr "phone: 車の電源オフのため、{} の音声を切断しました"
+
+#: openpilot/starpilot/soloist/supervisor.py
+msgid "Player exited ({})"
+msgstr "プレーヤーが終了しました（{}）"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Please wait..."
+msgstr "お待ちください..."
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Please wait{}"
+msgstr "お待ちください{}"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Power off"
+msgstr "電源オフ"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Prime adds 24/7 LTE to device and 1 year of cloud storage in connect."
+msgstr "prime に加入すると、デバイスで24時間365日の LTE 接続と、connect での1年間のクラウドストレージを利用できます。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Prime also includes commacare extended device warranty."
+msgstr "prime には、デバイスの延長保証 commacare も含まれます。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Prime lets you view live video and GPS location remotely in connect."
+msgstr "prime に加入すると、connect でライブ映像と GPS の位置情報をリモートで確認できます。"
+
+#: openpilot/starpilot/system/starport/compat_report.py
+msgid "Projected, then failed: {}"
+msgstr "投影後に失敗: {}"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "RESTART"
+msgstr "再起動"
+
+#: openpilot/selfdrive/ui/layouts/settings/software.py
+msgid "RESTORE"
+msgstr "復元"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Read more about openpilot limitations"
+msgstr "openpilot の制限について詳しく見る"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Read-only location"
+msgstr "読み取り専用の場所"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Rebecca, Adrift"
+msgstr "Rebecca, Adrift"
+
+#: openpilot/system/ui/mici_reset.py
+msgid "Reboot to try again"
+msgstr "再起動してやり直してください"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Record & upload cabin camera"
+msgstr "車内カメラを録画してアップロード"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Record & upload mic audio"
+msgstr "マイク音声を録音してアップロード"
+
+#: openpilot/starpilot/replay/render.py
+msgid "Recorded camera unavailable"
+msgstr "録画されたカメラ映像を利用できません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Regulatory info"
+msgstr "規制情報"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Renaming..."
+msgstr "名前を変更中..."
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "Renderer exited with {}"
+msgstr "レンダラーが終了しました（{}）"
+
+#: openpilot/starpilot/system/starport/view.py
+msgid "Renderer is unavailable"
+msgstr "レンダラーを利用できません"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Repeated hour:"
+msgstr "重複する時刻:"
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"Reset &\n"
+"erase"
+msgstr ""
+"リセットして\n"
+"消去"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Reset calibration"
+msgstr "キャリブレーションをリセット"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"Reset driver\n"
+"monitoring"
+msgstr ""
+"ドライバーモニタリングを\n"
+"リセット"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid "Reset driver monitoring"
+msgstr "ドライバーモニタリングをリセット"
+
+#: openpilot/system/ui/mici_reset.py
+msgid "Reset failed"
+msgstr "リセット失敗"
+
+#: openpilot/starpilot/ui/feature_settings_compact.py
+msgid "Reset speed-limit offsets to zero? {}. saved control may resume if its switch is on; its switch will not change"
+msgstr "制限速度オフセットをゼロに戻しますか？{}。スイッチがオンの場合、保存済みの制御が再開することがあります（スイッチ自体は変わりません）"
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"Reset triggered by\n"
+"tapping the screen"
+msgstr ""
+"画面のタップにより\n"
+"リセットが要求されました"
+
+#: openpilot/system/ui/mici_reset.py
+msgid "Resetting device"
+msgstr "デバイスをリセット中"
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"Resetting erases\n"
+"all user content & data"
+msgstr ""
+"リセットすると、ユーザーの\n"
+"コンテンツとデータがすべて消去されます"
+
+#: openpilot/starpilot/ui/feature_settings_compact.py
+msgid "Restore automatic delay learning"
+msgstr "遅延の自動学習に戻す"
+
+#: openpilot/starpilot/galaxy/flm_backup.py
+msgid "Reviewed backup settings"
+msgstr "確認したバックアップの設定"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Right hand driving"
+msgstr "右ハンドル"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Safe mode"
+msgstr "セーフモード"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Scan QR code"
+msgstr "QR コードをスキャン"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Scan QR code or visit {}"
+msgstr "QR コードをスキャンするか {} へ"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Scan to claim trial"
+msgstr "スキャンして無料体験を開始"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid ""
+"Scan to manage\n"
+"prime status"
+msgstr ""
+"スキャンして\n"
+"prime の状態を管理"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid ""
+"Scan to open\n"
+"device prime settings"
+msgstr ""
+"スキャンして\n"
+"デバイスの prime 設定を開く"
+
+#: openpilot/selfdrive/ui/mici/widgets/dialog.py
+msgid "Scroll for details"
+msgstr "スクロールして詳細を表示"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "Searching for networks"
+msgstr "ネットワークを検索中"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Second occurrence"
+msgstr "2 回目"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Select a different sound pack before removing this one"
+msgstr "このサウンドパックを削除する前に、別のサウンドパックを選んでください"
+
+#: openpilot/starpilot/system/starport/usb_accessory.py
+msgid "Session closed"
+msgstr "セッションが終了しました"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/desktop.py
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Set Date & Time"
+msgstr "日付と時刻を設定"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/desktop.py
+msgid "Set Manually"
+msgstr "手動で設定"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Set Time"
+msgstr "時刻を設定"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Setting time…"
+msgstr "時刻を設定しています…"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/terminal.py
+msgid "Shell exited. Return to Desktop to open a new session."
+msgstr "シェルが終了しました。新しいセッションを開くには、デスクトップに戻ってください。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/terminal.py
+msgid "Shell input limit reached. Return to Desktop to open a new session."
+msgstr "シェルの入力上限に達しました。新しいセッションを開くには、デスクトップに戻ってください。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Shield ready"
+msgstr "シールド準備完了"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Shift"
+msgstr "Shift"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/__init__.py
+msgid "Sim (...{})"
+msgstr "SIM (...{})"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"Slide to\n"
+"{}"
+msgstr ""
+"スライドして\n"
+"{}"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/esim_ui.py
+msgid "Slide to delete"
+msgstr "スライドして削除"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/wifi_ui.py
+msgid "Slide to forget"
+msgstr "スライドして登録解除"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"Slide to install\n"
+"custom software"
+msgstr ""
+"スライドして\n"
+"カスタムソフトウェアをインストール"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"Slide to install\n"
+"openpilot"
+msgstr ""
+"スライドして\n"
+"openpilot をインストール"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound archive contains no WAV files"
+msgstr "サウンドアーカイブに WAV ファイルが含まれていません"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound archive too large"
+msgstr "サウンドアーカイブが大きすぎます"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound catalog unavailable"
+msgstr "サウンドカタログを取得できません"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound file length mismatch"
+msgstr "サウンドファイルのサイズが一致しません"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound pack already exists"
+msgstr "サウンドパックはすでに存在します"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound pack could not be removed"
+msgstr "サウンドパックを削除できませんでした"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Sound storage unavailable"
+msgstr "サウンドの保存領域を利用できません"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Space"
+msgstr "Space"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Space is rude. Try again."
+msgstr "宇宙は容赦ない。もう一度どうぞ。"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Ssh keys"
+msgstr "SSH キー"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Starburst!"
+msgstr "スターバースト！"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Start floating"
+msgstr "浮上スタート"
+
+#: openpilot/selfdrive/ui/mici/onroad/augmented_road_view.py
+msgid "Start the car"
+msgstr "車を始動すると"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Status {} ({})"
+msgstr "ステータス {}（{}）"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Still unbothered."
+msgstr "まだまだ平気。"
+
+#: openpilot/starpilot/galaxy/web/js/navigation.js
+msgid "Stop sharing in the old app before turning it on in the new one."
+msgstr "新しいスマホのアプリでオンにする前に、古いスマホのアプリで共有を停止してください。"
+
+#: openpilot/starpilot/system/starport/bugsink_report.py
+#: openpilot/starpilot/system/starport/compat_report.py
+msgid "Stopped at {}"
+msgstr "{} で停止"
+
+#: openpilot/starpilot/galaxy/web/js/flm-training-results.js
+msgid "Suggested {} (from {}; change {})"
+msgstr "提案値 {}（元の値 {}、変化量 {}）"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"Swipe down to go\n"
+"back and try again"
+msgstr ""
+"下にスワイプして戻り、\n"
+"もう一度お試しください"
+
+#: openpilot/system/ui/mici_setup.py
+msgid "Swipe down to go back"
+msgstr "下にスワイプして戻る"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Swipe each wheel to select the local date and time."
+msgstr "各ホイールをスワイプして、現地の日付と時刻を選んでください。"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+msgid "Swipe for QR code"
+msgstr "スワイプで QR コードを表示"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Symbolic link"
+msgstr "シンボリックリンク"
+
+#: openpilot/selfdrive/ui/mici/onroad/augmented_road_view.py
+msgid "System booting"
+msgstr "システム起動中"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "TIME"
+msgstr "時刻"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "TIME ZONE"
+msgstr "タイムゾーン"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/rebecca.py
+msgid "Tap to Float. Dodge everything."
+msgstr "タップで浮上。すべてをよけよう。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/clock.py
+msgid "Tap to change"
+msgstr "タップして変更"
+
+#: openpilot/selfdrive/ui/mici/layouts/onboarding.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+msgid ""
+"Terms &\n"
+"conditions"
+msgstr ""
+"利用規約を\n"
+"確認"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/network/network_layout.py
+msgid "Tethering password"
+msgstr "テザリングのパスワード"
+
+#: openpilot/system/ui/mici_updater.py
+msgid ""
+"The download size\n"
+"is approximately 1 GB"
+msgstr ""
+"ダウンロードサイズは\n"
+"約1 GB です"
+
+#: openpilot/starpilot/ui/galaxy_access.py
+msgid "This comma's name"
+msgstr "この comma の名前"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "This folder is empty."
+msgstr "このフォルダは空です。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "This item and its contents cannot be restored."
+msgstr "この項目とその中身は元に戻せません。"
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"This may take up to\n"
+"a minute..."
+msgstr ""
+"最大1分ほど\n"
+"かかります..."
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"This may take up to\n"
+"a minute{}"
+msgstr ""
+"最大1分ほど\n"
+"かかります{}"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "This name already exists. Choose another name or folder."
+msgstr "この名前はすでに存在します。別の名前かフォルダを選んでください。"
+
+#: openpilot/starpilot/galaxy/tmux_live.py
+msgid "Tmux is not installed in this build. Install a complete StarPilot build to use the live console."
+msgstr "このビルドには tmux がインストールされていません。ライブコンソールを使うには、完全な StarPilot のビルドをインストールしてください。"
+
+#: openpilot/starpilot/galaxy/web/js/starport.js
+msgid "To pair?"
+msgstr "とペアリング？"
+
+#: openpilot/selfdrive/ui/mici/onroad/augmented_road_view.py
+msgid "To use StarPilot"
+msgstr "StarPilot を使えます"
+
+#: openpilot/starpilot/system/starport/bootstrap.py
+msgid "Too many bootstrap frames"
+msgstr "ブートストラップのフレームが多すぎます"
+
+#: openpilot/starpilot/galaxy/web/js/models.js
+msgid "Tries a different model each drive"
+msgstr "ドライブごとに別のモデルを試します"
+
+#: openpilot/starpilot/audio/sound_pack.py
+msgid "Truncated WAV"
+msgstr "WAV が不完全です"
+
+#: openpilot/selfdrive/ui/body/layouts/onroad.py
+msgid "Turn on ignition to use"
+msgstr "イグニッションをオンにしてください"
+
+#: openpilot/starpilot/galaxy/web/js/starport-guided.js
+msgid "Turn the car off and on again"
+msgstr "車の電源を入れ直してください"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/developer.py
+msgid "Ui debug mode"
+msgstr "UI デバッグモード"
+
+#: openpilot/starpilot/galaxy/web/js/models.js
+msgid "Under 1 min"
+msgstr "1分未満"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Uninstall openpilot"
+msgstr "openpilot をアンインストール"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Unknown action"
+msgstr "不明な操作です"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "Unknown date"
+msgstr "日付不明"
+
+#: openpilot/starpilot/audio/downloads.py
+msgid "Unknown sound pack"
+msgstr "不明なサウンドパックです"
+
+#: openpilot/starpilot/galaxy/web/js/starport-guided.js
+msgid "Unplug the adapter for 10 seconds"
+msgstr "アダプターを10秒間抜いてください"
+
+#: openpilot/starpilot/vehicle_selection.py
+msgid "Unregistered vehicle"
+msgstr "登録されていない車両です"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid "Up to date"
+msgstr "最新です"
+
+#: openpilot/starpilot/ui/runtime_snapshot.py
+msgid "Up to date, last checked never"
+msgstr "最新です（最終確認：なし）"
+
+#: openpilot/starpilot/ui/runtime_snapshot.py
+msgid "Up to date, last checked previously"
+msgstr "最新です（以前に確認済み）"
+
+#: openpilot/system/ui/mici_updater.py
+msgid "Update required"
+msgstr "アップデートが必要"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/software.py
+msgid ""
+"Updater failed\n"
+"to respond"
+msgstr ""
+"アップデーターが\n"
+"応答しません"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid ""
+"Upgrade\n"
+"to prime"
+msgstr ""
+"prime に\n"
+"アップグレード"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/device_layout.py
+#: openpilot/selfdrive/ui/mici/layouts/settings/device/prime.py
+msgid "Upgrade to prime"
+msgstr "prime にアップグレード"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto AOL Engage / Disengage"
+msgstr "AOL の作動／解除音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto Cruise Engage / Disengage"
+msgstr "クルーズの作動／解除音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto Distracted Driver"
+msgstr "よそ見の注意音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto Engagement Refused"
+msgstr "作動拒否音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto General Prompt"
+msgstr "通知音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto Immediate Warning"
+msgstr "緊急警告音を自動にする"
+
+#: openpilot/starpilot/ui/sounds_owner.py
+msgid "Use Auto Soft Warning"
+msgstr "警告音を自動にする"
+
+#: openpilot/starpilot/connect/settings.py
+msgid ""
+"Use after\n"
+"next reboot"
+msgstr ""
+"次回の再起動後に\n"
+"使用"
+
+#: openpilot/selfdrive/ui/mici/layouts/settings/toggles.py
+msgid "Use metric units"
+msgstr "メートル法を使用"
+
+#: openpilot/system/ui/mici_reset.py
+msgid ""
+"User data partition\n"
+"could not be mounted"
+msgstr ""
+"ユーザーデータの\n"
+"パーティションをマウントできません"
+
+#: openpilot/system/ui/mici_setup.py
+msgid ""
+"Waiting for\n"
+"internet..."
+msgstr ""
+"インターネット\n"
+"接続を待機中..."
+
+#: openpilot/starpilot/galaxy/web/js/uniden.js
+msgid "Warning color"
+msgstr "警告の色"
+
+#: openpilot/starpilot/soloist/supervisor.py
+msgid "Your Bluetooth speaker"
+msgstr "お使いの Bluetooth スピーカー"
+
+#: openpilot/starpilot/galaxy/web/js/flm.js
+msgid "findingAccepted(idea))\">Accepted findings stay eligible for Auto Learn. Review the other suggested values below."
+msgstr "findingAccepted(idea))\">承認した検出結果も Auto Learn の対象のままです。そのほかの提案値は下で確認してください。"
+
+#: openpilot/selfdrive/ui/layouts/arabesque/tools/files.py
+msgid "items"
+msgstr "件"
+
+#: openpilot/starpilot/ui/runtime_snapshot.py
+msgid "up to date, last checked previously"
+msgstr "最新です（以前に確認済み）"
