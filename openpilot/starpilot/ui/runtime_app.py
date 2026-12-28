@@ -645,7 +645,7 @@ class StarShellSession(TeslaSpeedActions, ModelSettingsRuntime):
         elif command.action == SCREEN_OFF_ACTION:
           native_device.toggle_screen_off()
         elif command.action == CHILL_ACTION and self._feature_authority("long"):
-          ui_state.params.put_bool(CHILL_KEY, not chill_selected(ui_state.params), block=True)
+          live_params(ui_state.params).put_bool(CHILL_KEY, not chill_selected(ui_state.params), block=True)
       except (OSError, RuntimeError, ValueError, TypeError):
         pass
 
